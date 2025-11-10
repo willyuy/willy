@@ -1,0 +1,12 @@
+# Conecta tu carpeta a Git
+git init
+git add .
+git commit -m "Versión inicial del formulario"
+
+# Conecta tu carpeta local con el repositorio de GitHub que creaste
+# (Copia y pega la línea que te da GitHub, se verá parecida a esta)
+git remote add origin https://github.com/tu-usuario/formulario-interno.git
+
+# Sube el código
+git branch -M main
+git push -u origin main
